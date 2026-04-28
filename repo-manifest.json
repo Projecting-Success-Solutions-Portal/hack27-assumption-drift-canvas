@@ -1,0 +1,112 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "MPA \u2013 Critical Assumption Drift",
+      "challenge_description": "This challenge, presented by the Major Projects Association, focuses on managing critical assumption drift in projects and portfolios. It asks teams to design a system that captures, categorises and monitors project assumptions over time, tracks how they drift due to internal decisions or external changes, and applies confidence scoring and early\u2011warning indicators. The aim is to move assumption management from passive documentation to active assurance, enabling earlier intervention when plans fall out of alignment with reality.",
+      "challenge_slug": "challenge5",
+      "team_name": "Assumption Drift Canvas",
+      "team_slug": "d",
+      "name": "hack27-assumption-drift-canvas",
+      "child_repo_path": "submissions/hack27-challenge5-d",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-assumption-drift-canvas.git",
+      "description": "Assumption Drift Canvas focused on collaboratively mapping how critical assumptions emerge, drift and impact delivery confidence across projects. Using a shared visual workspace, the team structured the logic linking assumptions, confidence, external signals and portfolio\u2011level assurance to support earlier, clearer decision\u2011making.",
+      "key_outcomes": "Improves shared understanding and early detection of assumption risk by giving leaders a visual framework to discuss drift, confidence and intervention priorities, reducing late reactive responses.",
+      "important_files": [
+        {
+          "path": "miro.com.url",
+          "purpose": "Collaborative Miro board capturing assumption flows, drift logic and portfolio decision framing."
+        }
+      ],
+      "required_fields": {
+        "summary": "A visual framework for understanding and managing critical assumption drift.",
+        "problem": "Assumptions drift quietly and are hard to discuss clearly across project and portfolio stakeholders.",
+        "approach": "Use collaborative visual mapping to connect assumptions, confidence levels, drift drivers and decision actions.",
+        "deliverables": "Shared Miro canvas documenting the assumption assurance logic and portfolio view."
+      },
+      "thumbnail_path": "screen shots/image (1).png",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge5",
+        "miro",
+        "collaborative-design",
+        "data-analytics",
+        "assumption-management",
+        "portfolio-assurance",
+        "visual-thinking",
+        "early-warning",
+        "decision-support"
+      ],
+      "technologies": [
+        "Miro",
+        "collaborative-design",
+        "data-analytics"
+      ],
+      "members": []
+    }
+  ]
+}
